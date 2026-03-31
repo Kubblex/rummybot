@@ -1,2 +1,2 @@
-readme for simple rummy tactics for an ai bot
+simple tactics bot for gin rummy
 # rummybot
